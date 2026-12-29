@@ -1,0 +1,7 @@
+pandas
+numpy
+openpyxl
+matplotlib
+# для запросов к моделям
+requests
+tiktoken
