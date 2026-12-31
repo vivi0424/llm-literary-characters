@@ -6,8 +6,6 @@
 
 **Экспертные разметки в репозиторий не входят.** Здесь лежат промпты, код, ответы моделей и сводные результаты сравнения.
 
-*Prompts, code, model outputs and aggregate results for a study comparing six LLM configurations with two expert annotations of characters in 70 Russian short stories (1900–1930). The expert annotations are not published. The documentation is in Russian.*
-
 ![F1 в поиске говорящих персонажей](figures/01_f1_speakers.png)
 
 ## Главное
